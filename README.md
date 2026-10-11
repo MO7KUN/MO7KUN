@@ -1,62 +1,47 @@
 # Hi, I'm Mohamed Laaribi 👋
 
-### AI & Machine Learning | Intelligent Systems | Software Engineering
+### AI & Machine Learning · Data Engineering · Software Development
 
-I'm a Master's student in **Intelligent Systems Engineering at Ibn Tofail University**, building at the intersection of artificial intelligence, machine learning, data engineering, and software development.
+[Portfolio](http://mohamedlaaribi.me/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamedlaaribi/) · [GitHub](https://github.com/MO7KUN) · [Email](mailto:mohamedlaaribi45@gmail.com)
 
-My background in full-stack and software development gives me a practical foundation for building intelligent systems beyond the model itself — from APIs and web applications to Docker-based microservices and CI/CD workflows.
+I'm a **Master's student in Intelligent Systems Engineering at Ibn Tofail University**, based in Laayoune, Morocco. I build projects that connect machine learning and natural language processing with practical software: data pipelines, APIs, web applications, and containerized services.
 
-## 🧠 Current Focus
+**Currently seeking a final-year internship (PFE) or an entry-level opportunity in AI, data, or software engineering.**
 
-- Machine Learning & Artificial Intelligence
-- Natural Language Processing
-- Python & Data Engineering
-- Deep Learning
-- Docker, Microservices & REST APIs
-- Backend & Full-Stack Development
+## Selected projects
 
-## 🚀 Selected Projects
+- **[Hotel Price Prediction & Tourism Analytics](https://github.com/MO7KUN/Hotel-Price-Prediction-and-Tourism-Analytics)** — Hotel room-price regression, tuned tree models, K-Means positioning, and an interactive tourism dashboard.
+- **[UniversiBot](https://github.com/MO7KUN/UniversiBot)** — A French-language university assistant with Rasa, a web interface, Docker Compose, and a simulated cloud deployment.
+- **[Smart Spell Checker](https://github.com/MO7KUN/Smart-Spell-Checker)** — French spelling correction using a Seq2Seq LSTM autoencoder and the Lexique383 lexical resource.
+- **[Football Player Market Value Prediction](https://github.com/MO7KUN/Football-Player-Market-Value-Prediction)** — Analysis of player performance and market value using Transfermarkt data, temporal regression, and clustering.
+- **[Soubai-Shop](https://github.com/MO7KUN/Soubai-Shop)** — An e-commerce web application with product and category pages, a shopping cart, checkout, and an administration area.
 
-### 🤖 UniversiBot
-Intelligent university chatbot built around containerized Docker microservices, REST APIs, and a CI/CD workflow.
+[Explore all my repositories →](https://github.com/MO7KUN?tab=repositories)
 
-### 🧠 Smart Spell Checker
-French NLP spelling-correction project using a Seq2Seq LSTM autoencoder and the Lexique383 lexical resource.
+## Skills & tools
 
-### ⚽ Football Player Market Value Prediction
-Machine learning project for estimating professional football-player market values.
+- **Programming:** Python, JavaScript, C#, PHP, HTML, CSS
+- **AI & data:** Machine learning, natural language processing, Seq2Seq, LSTM, regression, clustering
+- **Software & DevOps:** Docker, microservices, REST APIs, CI/CD, Git, GitHub
+- **Web:** ASP.NET, Blazor, Bootstrap
+- **Design:** Adobe Photoshop, Adobe Illustrator
 
-### 🛒 Soubai-Shop
-E-commerce web project with products, categories, cart, checkout, and administration functionality.
+## Experience
 
-## 🛠️ Technologies
+- **Web Developer Intern · Atlas Sahara** — May–June 2025. Contributed to an ASP.NET and Blazor application for managing gas stations across the Sahara region.
+- **Digital Archivist · Provincial Directorate of Education** — May–June 2023. Archived documents and updated archiving software in C#.
+- **Web Developer & Designer · DEGILUX** — July 2022–January 2023. Created visual materials and contributed to websites and applications for local initiatives.
 
-**Languages:** Python · JavaScript · C# · PHP · HTML · CSS  
-**AI & Data:** Machine Learning · NLP · Seq2Seq · LSTM  
-**Software & DevOps:** Docker · Microservices · REST APIs · CI/CD · Git · GitHub  
-**Web:** ASP.NET · Blazor · Bootstrap
+## Education
 
-## 🎓 Education
+- **Master's · Intelligent Systems Engineering (AICS/ISI)** — Ibn Tofail University, 2025–2027 (expected).
+- **Bachelor's · Mathematics & Computer Science** — Ibn Tofail University, 2023–2024.
+- **BTS · Information Systems Development** — 2021–2023.
 
-**Master's — Intelligent Systems Engineering (AICS/ISI)**  
-Ibn Tofail University · 2025–2027 (expected)
+## Languages
 
-**Bachelor's — Mathematics & Computer Science**  
-Ibn Tofail University · 2023–2024
+**Arabic:** Native · **English:** C1 (TOEIC 960/990) · **French:** Intermediate
 
-**BTS — Information Systems Development**  
-2021–2023
+## Let's connect
 
-## 🌍 Languages
-
-Arabic — Native  
-English — C1 · TOEIC 960/990  
-French — Intermediate
-
-## 📫 Connect
-
-- LinkedIn: https://www.linkedin.com/in/mohamedlaaribi/
-- Explore my repositories below to see what I'm building.
-
----
-*Interested in applying AI and software engineering to practical, scalable systems.*
+Discover my work on [my portfolio](http://mohamedlaaribi.me/Portfolio/), connect on [LinkedIn](https://www.linkedin.com/in/mohamedlaaribi/), or email me at [mohamedlaaribi45@gmail.com](mailto:mohamedlaaribi45@gmail.com).
