@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 110">
+<title>Python, SQL, Docker, Git and JavaScript</title>
+<style>@keyframes float{50%{transform:translateY(-4px)}}@media(prefers-reduced-motion:no-preference){.icon{animation:float 3s ease-in-out infinite}}</style>
+<rect width="960" height="110" rx="16" fill="#191a21"/>
+<g font-family="monospace" font-size="20" fill="#f5efed" text-anchor="middle">
+<g transform="translate(96 36)"><g class="icon"><path id="snake" fill="#83badf" d="M-13 2h-6q-7 0-7 7v7q0 7 7 7h5v-6q0-6 6-6H6q6 0 6-6V-5q0-6-6-6H-6q-6 0-6 6v4H0v3zM-7-7h4v4h-4z" fill-rule="evenodd" transform="translate(0 -12)"/><path fill="#ffcf7a" d="M13-2h6q7 0 7-7v-7q0-7-7-7h-5v6q0 6-6 6H-6q-6 0-6 6V5q0 6 6 6H6q6 0 6-6V1H0v-3zM7 7H3V3h4z" transform="translate(0 12)" fill-rule="evenodd"/></g><text y="52">Python</text></g>
+<g transform="translate(288 36)"><g class="icon" style="animation-delay:-.6s" stroke="#91dfcd" stroke-width="3" fill="none"><ellipse cy="-14" rx="20" ry="7"/><path d="M-20-14v28c0 10 40 10 40 0v-28M-20 0c0 10 40 10 40 0"/></g><text y="52">SQL</text></g>
+<g transform="translate(480 36)"><path class="icon" style="animation-delay:-1.2s" fill="#69c6f6" d="M-27 3H13Q21 3 18-10Q26-9 26-4L33-3Q31 3 22 4Q16 22-7 22Q-23 22-27 3M-24 1v-7h7v7zM-15 1v-7h7v7zM-6 1v-7h7v7zM3 1v-7h7v7zM-15-8v-7h7v7zM-6-8v-7h7v7zM-6-17v-7h7v7z"/><text y="52">Docker</text></g>
+<g transform="translate(672 36)"><g class="icon" style="animation-delay:-1.8s"><rect x="-18" y="-18" width="36" height="36" rx="4" fill="#ff9679" transform="rotate(45)"/><path d="M-12-14L11 9M-3-5V12" stroke="#191a21" stroke-width="3"/><g fill="#191a21"><circle cx="-3" cy="-5" r="4"/><circle cx="-3" cy="12" r="4"/><circle cx="11" cy="9" r="4"/></g></g><text y="52">Git</text></g>
+<g transform="translate(864 36)"><g class="icon" style="animation-delay:-2.4s"><rect x="-21" y="-21" width="42" height="42" fill="#ffda85"/><text x="5" y="15" font-weight="bold" font-size="23" fill="#191a21">JS</text></g><text y="52">JavaScript</text></g>
+</g></svg>

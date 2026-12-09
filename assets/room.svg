@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" role="img" aria-label="Mohamed Laaribi’s studio at sunset">
+<style>
+@keyframes flicker{50%{opacity:.2}}@keyframes rise{to{transform:translateY(-12px);opacity:0}}@keyframes drift{to{transform:translateX(32px)}}
+@media(prefers-reduced-motion:no-preference){.star{animation:flicker 2s steps(3) infinite}.steam{animation:rise 3s steps(6) infinite}.cloud{animation:drift 14s steps(16) infinite alternate}}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#50478b"/><stop offset=".52" stop-color="#ed7780"/><stop offset="1" stop-color="#ffcf84"/></linearGradient>
+<linearGradient id="wall"><stop stop-color="#191a21"/><stop offset="1" stop-color="#453048"/></linearGradient>
+<pattern id="keys" width="10" height="6" patternUnits="userSpaceOnUse"><rect width="8" height="4" fill="#c89c95"/></pattern>
+<pattern id="lights" width="23" height="16" patternUnits="userSpaceOnUse"><path fill="#ffb585" d="M2 3h4v5H2zM12 4h4v3h-4z"/></pattern>
+</defs>
+<rect width="960" height="316" rx="18" fill="url(#wall)"/>
+<svg x="41" y="40" width="78" height="78" xmlns="http://www.w3.org/2000/svg" viewBox="16 18 260 260" role="img" aria-label="Mohamed Laaribi monogram">
+  <title>Mohamed Laaribi</title>
+  <rect x="16" y="18" width="260" height="260" rx="52" fill="#1D1F22"/>
+  <g fill="#F5EFED">
+    <path d="M 30.2,220 60.4,77.2 H 99.8 L 106.2,184 H 107 L 160.6,77.2 H 202 L 171.8,220 h -27.4 l 14.2,-67.6 q 1.4,-6.8 3.2,-14.4 2,-7.8 3.8,-15.2 2,-7.6 3.6,-13.4 h -0.8 L 112.8,220 H 85.4 l -6,-110.6 h -0.8 q -0.4,4.2 -1.6,11.6 -1.2,7.2 -2.8,15.8 -1.4,8.6 -3.2,16.8 L 57,220 Z"/>
+    <path d="m 178.19983,220 30.2,-142.8 h 29.8 l -25,117.8 h 50 l -5.2,25 z"/>
+  </g>
+</svg>
+
+<g font-family="Arial,sans-serif" fill="#f5efed" font-size="56" font-weight="700" letter-spacing="-2"><text x="42" y="181">Mohamed</text><text x="42" y="237">Laaribi</text></g>
+<text x="45" y="279" fill="#ffc192" font-family="monospace" font-size="17" letter-spacing="2">APPLIED ML / NLP</text>
+<g shape-rendering="crispEdges">
+<path fill="#151422" d="M494 20h366v204H494z"/><path fill="url(#sky)" d="M504 30h346v180H504z"/>
+<path fill="#ffda98" d="M748 88h28v4h8v8h6v8h4v26h-4v8h-6v6h-44v-6h-6v-8h-4v-26h4v-8h6v-8h8z"/>
+<path class="cloud" fill="#ffab9e" d="M523 96h24v-6h15v-5h27v6h19v6h22v4H523zM692 66h29v-6h22v6h18v4h-69z"/>
+<path class="star" fill="#fff1cd" d="M549 48h4v4h-4zM612 66h4v4h-4zM787 47h3v3h-3zM700 88h4v4h-4zM817 76h4v4h-4z"/>
+<path fill="#aa526e" d="M504 137h30v-8h32v-9h39v10h15v8h28v8h84v-6h34v-5h25v-8h32v-5h27v88H504z"/>
+<path id="town" fill="#603c63" d="M504 155h49v-10h28v12h84v-7h31v-9h20v20h18v-11h37v11h24v-47h4v-9h4v9h4v44h17v-17h26v69H504z"/>
+<path fill="url(#lights)" d="M690 163h156v47H690z"/>
+<path fill="#251f35" d="M662 27h9v188h-9zM503 115h348v6H503zM484 210h390v10H484z"/>
+<path fill="#976477" d="M485 210h389v4H485z"/>
+<path fill="#211a2d" d="M388 254h548v14H388zM410 268h20v48h-20zM892 268h20v48h-20z"/>
+<path fill="#b26458" d="M386 245h552v11H386z"/><path fill="#ffad77" d="M386 245h552v4H386z"/>
+<path fill="#161728" d="M596 211h18v29h29v5h-77v-5h30zM513 116h184v112H513z"/>
+<path fill="#484464" d="M513 116h184v4H513zM513 120h4v108h-4z"/>
+<path fill="#24263d" d="M523 127h164v89H523z"/>
+<path fill="#ff9479" d="M531 134h5v5h-5zM544 134h5v5h-5zM557 134h5v5h-5zM536 151h26v5h-26zM547 180h35v5h-35z"/>
+<path fill="#81dcc9" d="M569 151h39v5h-39zM547 161h20v5h-20zM574 161h54v5h-54zM588 180h46v5h-46zM536 194h30v5h-30z"/>
+<path fill="#ffc288" d="M558 170h32v5h-32zM596 170h57v5h-57zM572 194h19v5h-19z"/>
+<path fill="#fff" class="star" d="M598 193h5v8h-5z"/>
+<path fill="#222235" d="M532 237h103l10 8H522z"/><rect x="530" y="238" width="106" height="7" fill="url(#keys)"/>
+<path fill="#603950" d="M409 241h56v4h-56zM434 174h7v68h-7zM434 172l34-32h7l-34 38z"/>
+<path fill="#ffc979" d="M458 167h46v6h-46z"/><path fill="#df7959" d="M469 139h17v6h6v8h6v8h6v7h-46v-7h5v-12h6z"/>
+<path fill="#ffc577" opacity=".12" d="M458 173h46l34 71H419z"/>
+<path fill="#fbd5a2" d="M713 219h29v4h10v14h-10v5h-4v3h-21v-3h-4z"/><path fill="#39273f" d="M742 226h6v8h-6z"/>
+<path class="steam" fill="#fee4ce" d="M721 211v-8h4v8zM725 203v-6h4v6zM734 214v-9h3v9z"/>
+<path fill="#1c1c2b" d="M775 241h8v-12h10v-6h23v-13l8 7h12l8-7v26h-5v9h-64zM782 245h-14v-4h-7v-14h5v10h16z"/>
+<path fill="#fbc281" d="M821 227h4v3h-4zM835 227h4v3h-4z"/>
+<path fill="#388780" d="M887 219v-53h7v40h6v-28h8v32h-14v9zM884 205h-9v-7h-6v-24h8v20h10z"/>
+<path fill="#77b695" d="M888 160h6v36h-6zM869 172h5v18h-5zM902 176h5v12h-5z"/>
+<path fill="#d87761" d="M870 214h42v8h-5v23h-32v-23h-5z"/><path fill="#ffb081" d="M870 214h42v5h-42z"/>
+</g></svg>

@@ -1,12 +1,38 @@
-# Mohamed Laaribi
-
-I’m an MSc student in Intelligent Systems Engineering at Ibn Tofail University. I build applied machine learning and NLP projects with documented evaluations and runnable demos. I’m seeking a final-year internship (PFE) in AI/ML or data engineering starting in February 2027.
+[![Mohamed Laaribi — Applied ML and NLP. A pixel-art desk overlooking the city at sunset.](assets/room.svg)](https://mohamedlaaribi.me/)
 
 [Portfolio](https://mohamedlaaribi.me/) · [LinkedIn](https://www.linkedin.com/in/mohamedlaaribi) · [Email](mailto:mohamedlaaribi45@gmail.com)
 
-## Featured projects
+I’m **Mohamed Laaribi**, an MSc student in Intelligent Systems Engineering at Ibn Tofail University. I build football forecasting tools and French-language assistants. I’m looking for a **final-year internship in AI, machine learning or data engineering starting February 2027**.
 
-- **[Football Player Market Value Prediction](https://github.com/MO7KUN/Football-Player-Market-Value-Prediction)** — Co-developed a temporal regression study with €7.65m MAE on the 2025 holdout. A last-known-value baseline performed better on the matched subset. [Results explorer](https://mohamedlaaribi.me/Football-Player-Market-Value-Prediction/)
-- **[UniversiBot](https://github.com/MO7KUN/UniversiBot)** — Designed a French-language university assistant with Rasa, three Docker Compose services, and CI. The browser demo previews the interface. [Preview](https://mohamedlaaribi.me/UniversiBot/)
-- **[Hotel Price Prediction & Tourism Analytics](https://github.com/MO7KUN/Hotel-Price-Prediction-and-Tourism-Analytics)** — Built a room-price regression pipeline and tourism dashboard. The property-disjoint test MAE was €51.15 per night, and simple baselines remain competitive. [Dashboard](https://mohamedlaaribi.me/Hotel-Price-Prediction-and-Tourism-Analytics/)
-- **[Footy](https://github.com/MO7KUN/Footy)** — Built a football match centre with live scores, historical standings, and knockout brackets. The repository includes model tests and web, desktop, and Android code. [Live site](https://mohamedlaaribi.me/Footy/)
+## Selected work
+
+**[Games Predictor](https://github.com/MO7KUN/Games-predictor)** · [Explore a gameweek](https://mohamedlaaribi.me/Games-predictor/)
+
+I use historical results to estimate the chances of a home win, draw or away win across five European leagues.
+
+**[CampusBot](https://github.com/MO7KUN/CampusBot)** · Python, RDF and SPARQL
+
+My team and I mapped 24 places and 32 passages on a fictional campus. CampusBot uses that graph to answer route questions in French.
+
+**[Football Player Market Value Prediction](https://github.com/MO7KUN/Football-Player-Market-Value-Prediction)** · [Explore the results](https://mohamedlaaribi.me/Football-Player-Market-Value-Prediction/)
+
+Our model’s mean absolute error was €7.65 million on the 2025 test set. On players with a previous valuation, simply reusing that value performed better.
+
+<details>
+<summary>More projects in NLP, tourism and football</summary>
+
+- [UniversiBot](https://github.com/MO7KUN/UniversiBot) — A French-language university assistant built with Rasa and Docker Compose. [Interface preview](https://mohamedlaaribi.me/UniversiBot/)
+- [Hotel Price Prediction](https://github.com/MO7KUN/Hotel-Price-Prediction-and-Tourism-Analytics) — The model missed nightly prices by €51.15 on average for properties held out of training. Simple baselines remained competitive. [Tourism dashboard](https://mohamedlaaribi.me/Hotel-Price-Prediction-and-Tourism-Analytics/)
+- [Footy](https://github.com/MO7KUN/Footy) — Live scores, historical standings and knockout brackets. [Match centre](https://mohamedlaaribi.me/Footy/)
+
+</details>
+
+## Tools I use
+
+![Python, SQL, Docker, Git and JavaScript](assets/stack.svg)
+
+## My last 12 weeks on GitHub
+
+[![Isometric skyline of daily public GitHub contributions over the last 84 days](assets/city.svg)](https://github.com/MO7KUN?tab=overview)
+
+Each block represents a day. Taller buildings mean more contributions, and peach marks the busiest day. [How the city is drawn](city.py)
